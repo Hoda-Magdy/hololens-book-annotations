@@ -1,0 +1,39 @@
+{
+  "books": [
+    {
+      "id": "book_001",
+      "title": "Placeholder Title One",
+      "author": "Author One",
+      "annotationText": "Replace this with the real annotation text for this book once you swap in your actual library list.",
+      "imageFileName": "book_001.jpg"
+    },
+    {
+      "id": "book_002",
+      "title": "Placeholder Title Two",
+      "author": "Author Two",
+      "annotationText": "Replace this with the real annotation text for this book once you swap in your actual library list.",
+      "imageFileName": "book_002.jpg"
+    },
+    {
+      "id": "book_003",
+      "title": "Placeholder Title Three",
+      "author": "Author Three",
+      "annotationText": "Replace this with the real annotation text for this book once you swap in your actual library list.",
+      "imageFileName": "book_003.jpg"
+    },
+    {
+      "id": "book_004",
+      "title": "Placeholder Title Four",
+      "author": "Author Four",
+      "annotationText": "Replace this with the real annotation text for this book once you swap in your actual library list.",
+      "imageFileName": "book_004.jpg"
+    },
+    {
+      "id": "book_005",
+      "title": "Placeholder Title Five",
+      "author": "Author Five",
+      "annotationText": "Replace this with the real annotation text for this book once you swap in your actual library list.",
+      "imageFileName": "book_005.jpg"
+    }
+  ]
+}
